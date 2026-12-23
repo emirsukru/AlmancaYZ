@@ -1,1 +1,1 @@
-# AlmancaYZ
+dosyaların tamamını indirdikten sonra index.html veya schueler.html dosyalarına tıklayrak web adreslerine ulaşılabilir. "index.html" daha çok öğretmenlere yönelik ve "Lehrerhandbuch" niteliğindeki bağlantı iken "schueler.html" öğrenciler için teknik terimler ve dikkat dağıtıcı unsurlardan uzak, tamamen ders kazanımına yönelik daha sadece bir öğrenci "Schülerbuch" bağlantısıdır.
